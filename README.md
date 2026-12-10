@@ -100,19 +100,19 @@ drwx------   ai-doktor/              private
 
 $ git log --stat
 
-  contributions (last year)     1761
-  commits (last year)           1095
+  contributions (last year)     1793
+  commits (last year)           1106
   public repos                    20
   languages used                  16
-  pull requests                  301
-  issues opened                  341
+  pull requests                  312
+  issues opened                  342
   followers                        1
 
-  TypeScript    34.0%
-  Python        19.9%
-  Dart          14.2%
-  Kotlin        12.3%
-  HTML          11.7%
+  TypeScript    33.2%
+  Python        19.7%
+  Dart          15.4%
+  Kotlin        12.0%
+  HTML          11.4%
   JavaScript     2.9%
 
 Public repositories only — the n8n, FastAPI and Twilio voice work
